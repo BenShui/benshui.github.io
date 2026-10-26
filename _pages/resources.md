@@ -19,6 +19,9 @@ nav_order: 4
 + [Advanced Micro Theory II - Game Theory](https://felixmunozgarcia.com/econs-503/)
 + Theory of Decision under Uncertainty by Itzhak Gilboa
 
+<p style="margin-top: 13px; font-size: 20px;"><b>Machine Learning and Causal Inference</b></p>
++ To be completed
+
 <p style="margin-top: 13px; font-size: 20px;"><b>Math Notes</b></p>
 
 **Probability Theory**:
