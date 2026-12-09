@@ -11,7 +11,7 @@ nav_order: 4
 
 <p style="margin-top: 13px; font-size: 20px;"><b>Asset Pricing</b></p>
 
-+ [Affine Term Structure Models](/files/Slides/ATSM_slides.pdf)
++ [Affine Term Structure Models](/files/Slides/ATSM_slides.pdf) (Old Version)
 
 <p style="margin-top: 13px; font-size: 20px;"><b>Microeconomics</b></p>
 
