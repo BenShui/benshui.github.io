@@ -6,6 +6,12 @@ description: Selected Research
 nav: true
 nav_order: 1
 redirect_to: /#research
+_styles: >
+  .entry { margin-bottom: 1.1rem; font-size: 0.94rem; line-height: 1.4; }
+  .entry p { margin: 0 0 0.2rem; }
+  .entry p:first-child { font-size: 1rem; }
+  .entry b { font-weight: 500; }
+  .entry .slidingDiv { display: none; margin: 0.3rem 0 0.4rem; text-align: justify; }
 ---
 
 <p style="margin-top: 13px; font-size: 20px;"><b>Working Papers</b></p>
@@ -47,3 +53,17 @@ redirect_to: /#research
 - **The Macroeconomic Announcement Return Cycles** (with Fabrizio Ghezzi)
   - Presentation: 
 - **Mortgage Rates and Monetary Policy**
+
+<script>
+  document.querySelectorAll(".show_hide").forEach(function (link) {
+    link.setAttribute("aria-expanded", "false");
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      var abstract = link.closest(".entry").querySelector(".slidingDiv");
+      var open = abstract.style.display !== "block";
+      abstract.style.display = open ? "block" : "none";
+      link.innerHTML = open ? "Abstract <b>\u00d7</b>" : "Abstract <b>+</b>";
+      link.setAttribute("aria-expanded", open);
+    });
+  });
+</script>
