@@ -17,22 +17,18 @@ _styles: >
 <p style="margin-top: 13px; font-size: 20px;"><b>Working Papers</b></p>
 
 <div class="entry">
-  <p><b><a href="/files/paper/LA_log_normal_v6.pdf">Rational Risk Seeking</a></b>, with Jun Liu and Kai Li</p>
+  <p><b><a href="/files/paper/LA_log_normal_v13.pdf">Local Risk Seeking</a></b>, with Jun Liu and Kai Li</p>
   <p>
     <a href="" class="show_hide">Abstract <b>+</b></a>
     <!-- &nbsp;|&nbsp; <a href="/files/Slides/YOUR_SLIDES.pdf">Slides</a> -->
     <!-- &nbsp;|&nbsp; <a href="https://github.com/BenShui/YOUR_REPO">Code</a> -->
   </p>
   <div class="slidingDiv">
-    People are risk-seeking in certain situations, though they are normally risk-averse. The loss aversion utility function provides such an example. Risk seeking is largely
-      understudied, probably because it usually does not allow optimal choices and are not
-      tractable. In this paper, we study the implications when risk seeking is incorporated
-      into the agent’s preferences. We show that risk seeking dramatically alters the agent’s
-      behaviors in stressed scenarios. It is optimal to take large long or short positions and
-      shun positions involving moderate levels of risk. The agent can swing between sizable
-      long and short positions with minor changes in market conditions. The agent may short
-      an asset with a positive risk premium. These behaviors are consistent with findings in
-      experimental and market settings but cannot be explained by risk-averse preferences.
+    Many models assume global risk aversion, yet people can be risk-seeking in certain situations. This paper studies the implications of this local risk seeking (LRS) using
+a standard portfolio choice problem. LRS generates rich implications, which are understudied. Investors optimally take extreme positions and avoid moderate exposures.
+Small changes in market conditions can trigger abrupt position reversals. Investors
+may short positive-risk-premium assets. LRS rationalizes these seemingly puzzling behaviors that are documented in the data. As applications, LRS helps generate optimal
+anti-diversification and explain the equity premium puzzle.
   </div>
 </div>
 
