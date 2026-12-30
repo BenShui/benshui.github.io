@@ -14,10 +14,8 @@ redirect_to: /#research
   <p><b><a href="/files/paper/LA_log_normal_v6.pdf">Rational Risk Seeking</a></b>, with Jun Liu and Kai Li</p>
   <p>
     <a href="" class="show_hide">Abstract <b>+</b></a>
-
-[//]: # (    &nbsp;|&nbsp; <a href="/files/Slides/YOUR_SLIDES.pdf">Slides</a>)
-
-[//]: # (    &nbsp;|&nbsp; <a href="https://github.com/BenShui/YOUR_REPO">Code</a>)
+    <!-- &nbsp;|&nbsp; <a href="/files/Slides/YOUR_SLIDES.pdf">Slides</a> -->
+    <!-- &nbsp;|&nbsp; <a href="https://github.com/BenShui/YOUR_REPO">Code</a> -->
   </p>
   <div class="slidingDiv">
     People are risk-seeking in certain situations, though they are normally risk-averse. The loss aversion utility function provides such an example. Risk seeking is largely
@@ -36,7 +34,7 @@ redirect_to: /#research
   <p><b>Estimating Dynamic Asset Pricing Models: Term Structure Models</b>, with Jun Liu and Kai Li</p>
   <p>
     <a href="" class="show_hide">Abstract <b>+</b></a>
-    &nbsp;|&nbsp; <a href="/files/Slides/EDAPM_Slides_1202.pdf.pdf">Slides</a>
+    &nbsp;|&nbsp; <a href="/files/Slides/EDAPM_Slides_1202.pdf">Slides</a>
   </p>
   <div class="slidingDiv">
     We develop a methodology that estimates dynamic asset pricing models with latent state variables by regressing the cross-section of excess returns on model-implied factor loadings. The methodology relaxes the exponential-affine stochastic discount factor that ties the physical dynamics to the risk-neutral dynamics: over a discrete time interval, both the conditional mean and the conditional variance of the state variables can differ between the two measures. The physical dynamics can therefore be specified and tested after the state variables are extracted. We apply the methodology to U.S. Treasury securities. The model prices yields and excess returns accurately, while the conditional volatility is measured by the realized covariance of the daily factors and risk premia are modeled flexibly. This alleviates the conventional trade-off between fitting the cross-section of yields and fitting their volatility. We document that the volatility that yields do not span affects bond risk premium, and that the relative contributions of expected short rates and term premia to yield volatility vary substantially over time.
